@@ -1,0 +1,75 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Data\ServicesData;
+use App\Data\ModelsData;
+use App\Data\ZonesData;
+use Illuminate\Http\Response;
+
+class SitemapController extends Controller
+{
+    public function index(): Response
+    {
+        $services = ServicesData::all();
+        $models = ModelsData::all();
+        $zones = ZonesData::all();
+
+        $urls = [];
+
+        // Static pages
+        $staticPages = [
+            ['url' => url('/'), 'priority' => '1.0', 'changefreq' => 'weekly'],
+            ['url' => url('/servizi'), 'priority' => '0.9', 'changefreq' => 'weekly'],
+            ['url' => url('/modelli'), 'priority' => '0.9', 'changefreq' => 'weekly'],
+            ['url' => url('/zone'), 'priority' => '0.8', 'changefreq' => 'monthly'],
+            ['url' => url('/prezzi'), 'priority' => '0.8', 'changefreq' => 'weekly'],
+            ['url' => url('/contatti'), 'priority' => '0.7', 'changefreq' => 'monthly'],
+            ['url' => url('/chi-siamo'), 'priority' => '0.6', 'changefreq' => 'monthly'],
+            ['url' => url('/preventivo'), 'priority' => '0.8', 'changefreq' => 'monthly'],
+            ['url' => url('/blog'), 'priority' => '0.7', 'changefreq' => 'weekly'],
+        ];
+
+        foreach ($staticPages as $page) {
+            $urls[] = $page;
+        }
+
+        // Service pages
+        foreach ($services as $service) {
+            $urls[] = [
+                'url' => url('/servizi/' . $service['slug']),
+                'priority' => '0.9',
+                'changefreq' => 'monthly',
+            ];
+        }
+
+        // Model pages
+        foreach ($models as $model) {
+            $urls[] = [
+                'url' => url('/modelli/' . $model['slug']),
+                'priority' => '0.8',
+                'changefreq' => 'monthly',
+            ];
+        }
+
+        // Zone pages
+        foreach ($zones as $zone) {
+            $urls[] = [
+                'url' => url('/zone/' . $zone['slug']),
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+            ];
+        }
+
+        $content = view('sitemap', compact('urls'))->render();
+
+        return response($content, 200, ['Content-Type' => 'application/xml']);
+    }
+
+    public function robots(): Response
+    {
+        $content = "User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /login\nSitemap: " . url('/sitemap.xml');
+
+        return response($content, 200, ['Content-Type' => 'text/plain']);
+    }
+}
