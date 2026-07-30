@@ -71,7 +71,7 @@ class ModelsData
                 'intro' => 'Il tuo iPhone 13 ha bisogno di assistenza? Il nostro centro a Torino offre riparazioni rapide con pezzi di ricambio certificati e garanzia.',
                 'repairs' => [
                     ['name' => 'Sostituzione Display OLED', 'price' => 119, 'time' => '45 min'],
-                    ['name' => 'Sostituzione Batteria', 'price' => 59, 'time' => '30 min'],
+                    ['name' => 'Sostituzione Batteria', 'price' => 65, 'time' => '30 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 109, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore Lightning', 'price' => 72, 'time' => '1 ora'],
                     ['name' => 'Sostituzione Vetro Posteriore', 'price' => 79, 'time' => '1-2 ore'],

@@ -61,6 +61,24 @@ class SitemapController extends Controller
             ];
         }
 
+        // Blog posts
+        // TODO: sincronizzare con BlogController::getSamplePosts quando il blog passa a DB
+        $blogPosts = [
+            ['slug' => 'come-capire-se-batteria-iphone-va-sostituita', 'lastmod' => '2024-01-15'],
+            ['slug' => 'cosa-fare-iphone-caduto-acqua', 'lastmod' => '2024-01-08'],
+            ['slug' => 'differenza-display-originale-compatibile-iphone', 'lastmod' => '2023-12-20'],
+            ['slug' => 'batteria-gonfia-iphone-13-schermo-sollevato', 'lastmod' => '2026-07-30'],
+        ];
+
+        foreach ($blogPosts as $post) {
+            $urls[] = [
+                'url' => url('/blog/' . $post['slug']),
+                'lastmod' => $post['lastmod'],
+                'priority' => '0.6',
+                'changefreq' => 'monthly',
+            ];
+        }
+
         $content = view('sitemap', compact('urls'))->render();
 
         return response($content, 200, ['Content-Type' => 'application/xml']);

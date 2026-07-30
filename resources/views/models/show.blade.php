@@ -33,6 +33,16 @@ $breadcrumbs = [
                 <p class="text-blue-800">{{ $model['specs'] }}</p>
             </div>
 
+            {{-- Callout: guida batteria gonfia --}}
+            @if($model['slug'] === 'riparazione-iphone-13')
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">
+                <p class="text-amber-700 font-medium">
+                    <span aria-hidden="true">⚠️</span> La batteria è gonfia o lo schermo si solleva? Leggi la nostra guida:
+                    <a href="/blog/batteria-gonfia-iphone-13-schermo-sollevato" class="text-amber-800 underline hover:text-amber-900 font-semibold">Batteria gonfia iPhone 13 e schermo sollevato: cosa fare subito</a>
+                </p>
+            </div>
+            @endif
+
             {{-- Repairs Pricing --}}
             <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-6">💰 Prezzi Riparazione {{ $model['title'] }}</h2>
