@@ -16,8 +16,8 @@ class VetrinoFotocameraController extends Controller
         $faqs = $this->hubFaqs();
 
         $seo = [
-            'title' => 'Vetrino Fotocamera iPhone Rotto? Sostituzione a Torino in 30 Min | 60€ Tutti i Modelli',
-            'description' => 'Sostituzione vetrino fotocamera iPhone a Torino: prezzo unico 60€ tutto incluso, per tutti i modelli. 30 minuti, garanzia 12 mesi, diagnosi gratuita. Corso Allamano 17.',
+            'title' => 'Vetrino Fotocamera iPhone Rotto? Ripara a Torino | 60€',
+            'description' => 'Vetrino fotocamera iPhone rotto? Sostituzione a Torino in 30 minuti, prezzo unico 60€ tutto incluso. Garanzia 12 mesi. Corso Allamano 17.',
             'canonical' => url('/vetrino-fotocamera-iphone'),
             'schema' => [
                 '@context' => 'https://schema.org',

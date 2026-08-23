@@ -59,8 +59,8 @@ class CameraLensModelSeeder extends Seeder
                     'name' => $name,
                     'price' => 60.00,
                     'repair_notes' => $notes,
-                    'meta_title' => "Vetrino Fotocamera {$name} Rotto? Torino in 30 Min | 60€",
-                    'meta_description' => "Vetro fotocamera {$name} rotto o crepato? Sostituzione vetrino in 30 minuti a Torino, Corso Allamano 17. Prezzo unico: 60€ tutto incluso. Prenota su WhatsApp.",
+                    'meta_title' => "Vetrino Fotocamera {$name} Rotto? Torino | 60€",
+                    'meta_description' => "Vetro fotocamera {$name} rotto? Sostituzione vetrino in 30 min a Torino, Corso Allamano 17. Prezzo unico 60€ tutto incluso. Prenota.",
                 ]
             );
         }
