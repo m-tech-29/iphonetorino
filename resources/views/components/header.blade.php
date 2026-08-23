@@ -47,6 +47,7 @@
                 <a href="{{ route('services.index') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Servizi</a>
                 <a href="{{ route('models.index') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Modelli</a>
                 <a href="{{ route('pricing') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Prezzi</a>
+                <a href="{{ route('vetrino-fotocamera.index') }}" class="text-blue-700 hover:text-blue-900 font-semibold transition-colors">Vetrino Fotocamera 60€</a>
                 <a href="{{ route('about') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Chi Siamo</a>
                 <a href="{{ route('blog.index') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Blog</a>
                 <a href="{{ route('contact') }}" class="text-gray-700 hover:text-blue-700 font-medium transition-colors">Contatti</a>
@@ -75,6 +76,7 @@
                 <a href="{{ route('services.index') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Servizi</a>
                 <a href="{{ route('models.index') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Modelli iPhone</a>
                 <a href="{{ route('pricing') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Prezzi</a>
+                <a href="{{ route('vetrino-fotocamera.index') }}" class="text-blue-700 hover:text-blue-900 font-semibold py-2">Vetrino Fotocamera 60€</a>
                 <a href="{{ route('about') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Chi Siamo</a>
                 <a href="{{ route('blog.index') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Blog</a>
                 <a href="{{ route('contact') }}" class="text-gray-700 hover:text-blue-700 font-medium py-2">Contatti</a>

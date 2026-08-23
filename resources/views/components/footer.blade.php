@@ -33,6 +33,7 @@
             <div>
                 <h3 class="font-bold text-white mb-4">Servizi</h3>
                 <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="{{ route('vetrino-fotocamera.index') }}" class="hover:text-white transition-colors font-medium text-blue-400">Vetrino Fotocamera 60€</a></li>
                     <li><a href="{{ route('services.show', 'riparazione-schermo-iphone') }}" class="hover:text-white transition-colors">Riparazione Schermo</a></li>
                     <li><a href="{{ route('services.show', 'sostituzione-batteria-iphone') }}" class="hover:text-white transition-colors">Sostituzione Batteria</a></li>
                     <li><a href="{{ route('services.show', 'riparazione-fotocamera-iphone') }}" class="hover:text-white transition-colors">Riparazione Fotocamera</a></li>

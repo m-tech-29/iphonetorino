@@ -79,6 +79,19 @@ class SitemapController extends Controller
             ];
         }
 
+        // Vetrino fotocamera: hub + pagine modello (da DB)
+        $urls[] = ['url' => url('/vetrino-fotocamera-iphone'), 'priority' => '0.9', 'changefreq' => 'weekly'];
+
+        if (\Illuminate\Support\Facades\Schema::hasTable('camera_lens_models')) {
+            foreach (\App\Models\CameraLensModel::all() as $lensModel) {
+                $urls[] = [
+                    'url' => url('/vetrino-fotocamera-iphone/' . $lensModel->slug),
+                    'priority' => '0.8',
+                    'changefreq' => 'monthly',
+                ];
+            }
+        }
+
         $content = view('sitemap', compact('urls'))->render();
 
         return response($content, 200, ['Content-Type' => 'application/xml']);
