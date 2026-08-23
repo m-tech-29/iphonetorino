@@ -11,7 +11,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // L'endpoint ops è autenticato via header X-Ops-Token, non da sessione:
+        // escluso dalla verifica CSRF.
+        $middleware->validateCsrfTokens(except: [
+            'ops/vetrino-reseed',
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

@@ -10,6 +10,7 @@ use App\Http\Controllers\BlogController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\VetrinoFotocameraController;
+use App\Http\Controllers\OpsController;
 use App\Http\Controllers\Admin\AdminDashboardController;
 use App\Http\Controllers\Admin\AdminServiceController;
 use App\Http\Controllers\Admin\AdminBlogController;
@@ -51,6 +52,11 @@ Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
 // Vetrino fotocamera iPhone (sezione programmatica, prezzo unico 60€)
 Route::get('/vetrino-fotocamera-iphone', [VetrinoFotocameraController::class, 'hub'])->name('vetrino-fotocamera.index');
 Route::get('/vetrino-fotocamera-iphone/{slug}', [VetrinoFotocameraController::class, 'show'])->name('vetrino-fotocamera.show');
+
+// Ops: reseed protetto da token in header (rate limited anti brute-force)
+Route::post('/ops/vetrino-reseed', [OpsController::class, 'vetrinoReseed'])
+    ->name('ops.vetrino-reseed')
+    ->middleware('throttle:5,1');
 
 // Admin panel
 Route::prefix('admin')->name('admin.')->middleware(['auth'])->group(function () {
