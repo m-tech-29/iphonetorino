@@ -99,12 +99,6 @@ return [
 
     'key' => env('APP_KEY'),
 
-    /*
-    | Token per l'endpoint ops protetto (POST /ops/vetrino-reseed).
-    | Impostare OPS_TOKEN nel .env; se vuoto l'endpoint è disabilitato.
-    */
-    'ops_token' => env('OPS_TOKEN'),
-
     'previous_keys' => [
         ...array_filter(
             explode(',', (string) env('APP_PREVIOUS_KEYS', ''))
