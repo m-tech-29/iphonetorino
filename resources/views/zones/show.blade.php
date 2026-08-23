@@ -20,8 +20,8 @@ $breadcrumbs = [
             @endforeach
         </div>
         <div class="flex flex-wrap gap-3">
-            <a href="tel:+390110000000" class="btn-primary">📞 Chiama Ora</a>
-            <a href="https://wa.me/393330000000" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+            <a href="tel:+393515022219" class="btn-primary">📞 Chiama Ora</a>
+            <a href="https://wa.me/393515022219" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
         </div>
     </div>
 </section>
@@ -73,10 +73,10 @@ $breadcrumbs = [
                 <h3 class="text-lg font-bold mb-2">Vieni da noi!</h3>
                 <p class="text-blue-100 text-sm mb-4">Raggiungiamo clienti da tutta Torino. Vieni senza appuntamento.</p>
                 <div class="space-y-3">
-                    <a href="tel:+390110000000" class="flex items-center gap-2 bg-white text-blue-700 font-bold px-4 py-3 rounded-lg w-full justify-center">
-                        📞 011 000 0000
+                    <a href="tel:+393515022219" class="flex items-center gap-2 bg-white text-blue-700 font-bold px-4 py-3 rounded-lg w-full justify-center">
+                        📞 351 502 2219
                     </a>
-                    <a href="https://wa.me/393330000000" target="_blank" class="flex items-center gap-2 bg-green-500 text-white font-bold px-4 py-3 rounded-lg w-full justify-center">
+                    <a href="https://wa.me/393515022219" target="_blank" class="flex items-center gap-2 bg-green-500 text-white font-bold px-4 py-3 rounded-lg w-full justify-center">
                         💬 WhatsApp
                     </a>
                 </div>

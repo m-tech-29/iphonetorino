@@ -8,7 +8,7 @@ slug: "iphone-17-pro-max"
 
 > **60€ — prezzo unico, tutto incluso**: vetrino di ricambio, manodopera, garanzia 12 mesi. La diagnosi è sempre gratuita.
 >
-> [Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2017%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+> [Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2017%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 17 Pro Max
 
@@ -50,4 +50,4 @@ Sì, li teniamo a stock: prenotando su WhatsApp li prepariamo prima del tuo arri
 
 Apri WhatsApp con il messaggio già scritto — *"Vetrino fotocamera iPhone 17 Pro Max — 60€"* — e ricevi subito la prima disponibilità. Altrimenti chiama il laboratorio o compila il modulo: diagnosi gratuita, 30 minuti, garanzia 12 mesi.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2017%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2017%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Modulo di prenotazione](#prenota)

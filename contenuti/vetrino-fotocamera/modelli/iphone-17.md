@@ -8,7 +8,7 @@ slug: "iphone-17"
 
 > **Prezzo unico: 60€, tutto incluso** — ricambio, manodopera, garanzia 12 mesi. La diagnosi è gratuita.
 >
-> [Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2017%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+> [Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2017%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Modulo di prenotazione](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 17
 
@@ -50,4 +50,4 @@ No: copre il pannello posteriore, non le lenti. I vetrini del modulo restano esp
 
 Il messaggio WhatsApp è già scritto — *"Vetrino fotocamera iPhone 17 — 60€"* — invialo e ti confermiamo subito la disponibilità del ricambio. Altrimenti chiama o compila il modulo: diagnosi gratuita, 30 minuti, garanzia 12 mesi.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2017%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2017%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)

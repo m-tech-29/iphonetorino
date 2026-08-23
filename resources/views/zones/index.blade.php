@@ -38,7 +38,7 @@ $breadcrumbs = [
         <h2 class="text-2xl font-bold text-gray-900 mb-4">Raggiungerci è Facile</h2>
         <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Il nostro centro di riparazione iPhone è nel cuore di Torino, facilmente raggiungibile con i mezzi pubblici (metro, bus, tram) e con l'auto. Parcheggio disponibile nelle vicinanze.</p>
         <div class="flex gap-4 justify-center flex-wrap">
-            <a href="tel:+390110000000" class="btn-primary">📞 011 000 0000</a>
+            <a href="tel:+393515022219" class="btn-primary">📞 351 502 2219</a>
             <a href="{{ route('contact') }}" class="btn-outline">📍 Come Arrivare</a>
         </div>
     </div>

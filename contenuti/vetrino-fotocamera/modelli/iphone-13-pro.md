@@ -11,7 +11,7 @@ Tre lenti enormi, macro, teleobiettivo 3x, LiDAR: la fotocamera di iPhone 13 Pro
 > ## Prezzo unico: 60€ — tutto incluso
 > Anche sul triplo modulo Pro: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+390110000000) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-pro)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+393515022219) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-pro)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 13 Pro
 
@@ -52,4 +52,4 @@ Ricambi premium con rivestimento anti-riflesso di pari qualità: fondamentale pe
 
 ---
 
-**Vetrino di iPhone 13 Pro crepato?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 Pro a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 13 Pro crepato?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 Pro a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

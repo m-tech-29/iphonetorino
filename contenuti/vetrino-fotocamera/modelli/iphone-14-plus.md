@@ -8,7 +8,7 @@ slug: "iphone-14-plus"
 
 > **Prezzo unico 60€, tutto incluso**: vetrino di ricambio, manodopera, garanzia 12 mesi. La diagnosi è gratuita.
 >
-> [WhatsApp diretto](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2014%20Plus%20%E2%80%94%2060%E2%82%AC) · [Telefona al laboratorio](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+> [WhatsApp diretto](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2014%20Plus%20%E2%80%94%2060%E2%82%AC) · [Telefona al laboratorio](tel:+393515022219) · [Modulo di prenotazione](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 14 Plus
 
@@ -50,4 +50,4 @@ Copre ricambio e manodopera per 12 mesi: se il vetrino installato presentasse di
 
 Invia il messaggio WhatsApp già compilato — *"Vetrino fotocamera iPhone 14 Plus — 60€"* — e ti rispondiamo con la prima fascia disponibile. In alternativa chiama o usa il modulo online.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2014%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2014%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)

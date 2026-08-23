@@ -11,7 +11,7 @@ iPhone XR monta una sola fotocamera posteriore, ma il suo vetrino sporge dal ret
 > ## Prezzo unico: 60€ — tutto incluso
 > Un solo prezzo, già tutto compreso: vetrino, manodopera, garanzia 12 mesi.
 >
-> [📲 WhatsApp con un tap](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XR%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+390110000000) · [📝 Prenota dal sito](/prenota/?servizio=vetrino-fotocamera&modello=iphone-xr)
+> [📲 WhatsApp con un tap](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XR%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+393515022219) · [📝 Prenota dal sito](/prenota/?servizio=vetrino-fotocamera&modello=iphone-xr)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone XR
 
@@ -54,4 +54,4 @@ Sì, accettiamo carte e bancomat oltre al contante. Il prezzo resta sempre 60€
 
 ---
 
-**Il vetrino di iPhone XR è crepato?** [Prenota ora su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XR%20a%2060%E2%82%AC.): il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone XR a 60€."* è già pronto da inviare. O passa in Corso Allamano 17, Torino — 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Il vetrino di iPhone XR è crepato?** [Prenota ora su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XR%20a%2060%E2%82%AC.): il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone XR a 60€."* è già pronto da inviare. O passa in Corso Allamano 17, Torino — 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

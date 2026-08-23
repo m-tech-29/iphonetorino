@@ -11,7 +11,7 @@ iPhone 13 mini concentra un modulo fotocamera da ammiraglia in un corpo minuscol
 > ## Prezzo unico: 60€ — tutto incluso
 > Ricambio, manodopera, garanzia 12 mesi. Sempre 60€, qualunque sia il tuo iPhone.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20mini%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+390110000000) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-mini)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20mini%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+393515022219) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-mini)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 13 mini
 
@@ -52,4 +52,4 @@ Reintegriamo adesivi e guarnizioni del modulo, ma la certificazione IP68 di fabb
 
 ---
 
-**Vetrino di iPhone 13 mini crepato?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20mini%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 mini a 60€."* è già compilato. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 13 mini crepato?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20mini%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 mini a 60€."* è già compilato. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

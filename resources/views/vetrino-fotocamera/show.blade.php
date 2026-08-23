@@ -28,7 +28,7 @@ $whatsappText = rawurlencode("Vetrino fotocamera {$model->name} — 60€");
                         <div class="text-4xl font-extrabold text-blue-700">{{ number_format((float) $model->price, 0, ',', '.') }}€</div>
                         <div class="text-sm text-gray-500 mt-1">Ricambio + manodopera + garanzia 12 mesi · 30 minuti</div>
                     </div>
-                    <a href="https://wa.me/393330000000?text={{ $whatsappText }}" target="_blank"
+                    <a href="https://wa.me/393515022219?text={{ $whatsappText }}" target="_blank"
                        class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-4 rounded-lg transition-colors text-lg">
                         💬 Prenota su WhatsApp
                     </a>
@@ -36,7 +36,7 @@ $whatsappText = rawurlencode("Vetrino fotocamera {$model->name} — 60€");
             </div>
 
             <div class="flex flex-wrap gap-3">
-                <a href="tel:+390110000000" class="btn-primary">📞 Chiama Ora</a>
+                <a href="tel:+393515022219" class="btn-primary">📞 Chiama Ora</a>
                 <a href="{{ route('quote') }}" class="btn-primary bg-white/20 hover:bg-white/30">Modulo Prenotazione</a>
             </div>
         </div>
@@ -128,7 +128,7 @@ $whatsappText = rawurlencode("Vetrino fotocamera {$model->name} — 60€");
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Lun - Ven</span><strong>9:00 - 19:00</strong></div>
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Sabato</span><strong>9:00 - 17:00</strong></div>
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Domenica</span><span class="text-gray-400">Chiuso</span></div>
-                    <div class="flex justify-between border-b border-gray-100 py-2"><span>WhatsApp</span><a href="https://wa.me/393330000000?text={{ $whatsappText }}" target="_blank" class="font-semibold text-blue-700">Scrivici ora</a></div>
+                    <div class="flex justify-between border-b border-gray-100 py-2"><span>WhatsApp</span><a href="https://wa.me/393515022219?text={{ $whatsappText }}" target="_blank" class="font-semibold text-blue-700">Scrivici ora</a></div>
                 </div>
             </div>
 
@@ -172,10 +172,10 @@ $whatsappText = rawurlencode("Vetrino fotocamera {$model->name} — 60€");
                 <h3 class="text-lg font-bold mb-4">Prenota per {{ $model->name }}</h3>
                 <p class="text-blue-100 text-sm mb-4">Vetrino fotocamera: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.</p>
                 <div class="space-y-3">
-                    <a href="tel:+390110000000" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
-                        📞 011 000 0000
+                    <a href="tel:+393515022219" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                        📞 351 502 2219
                     </a>
-                    <a href="https://wa.me/393330000000?text={{ $whatsappText }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                    <a href="https://wa.me/393515022219?text={{ $whatsappText }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
                         💬 WhatsApp
                     </a>
                     <a href="{{ route('quote') }}" class="flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white font-semibold px-4 py-3 rounded-lg transition-colors w-full justify-center">
@@ -201,8 +201,8 @@ $whatsappText = rawurlencode("Vetrino fotocamera {$model->name} — 60€");
         <h2 class="text-2xl font-bold mb-4">Vetrino fotocamera {{ $model->name }} rotto? Lo cambiamo oggi a 60€</h2>
         <p class="text-blue-100 mb-6">Diagnosi gratuita, 30 minuti in laboratorio, garanzia 12 mesi. Corso Allamano 17, Torino.</p>
         <div class="flex gap-4 justify-center flex-wrap">
-            <a href="tel:+390110000000" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
-            <a href="https://wa.me/393330000000?text={{ $whatsappText }}" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
+            <a href="tel:+393515022219" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
+            <a href="https://wa.me/393515022219?text={{ $whatsappText }}" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
             <a href="{{ route('quote') }}" class="bg-white/20 hover:bg-white/30 text-white font-semibold px-6 py-3 rounded-lg transition-colors">Modulo Prenotazione</a>
         </div>
     </div>

@@ -1,7 +1,7 @@
 {{-- Sticky mobile CTA bar --}}
 <div class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white border-t border-gray-200 shadow-lg safe-area-pb">
     <div class="grid grid-cols-2 gap-0">
-        <a href="tel:+390110000000"
+        <a href="tel:+393515022219"
            class="flex items-center justify-center gap-2 bg-blue-700 text-white font-semibold py-4 hover:bg-blue-800 transition-colors"
            onclick="if(typeof gtag !== 'undefined') gtag('event', 'click_to_call', {event_category: 'CTA'})">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -9,7 +9,7 @@
             </svg>
             <span>Chiama Ora</span>
         </a>
-        <a href="https://wa.me/393330000000?text=Ciao,%20ho%20bisogno%20di%20riparare%20il%20mio%20iPhone"
+        <a href="https://wa.me/393515022219?text=Ciao,%20ho%20bisogno%20di%20riparare%20il%20mio%20iPhone"
            target="_blank" rel="noopener"
            class="flex items-center justify-center gap-2 bg-green-500 text-white font-semibold py-4 hover:bg-green-600 transition-colors"
            onclick="if(typeof gtag !== 'undefined') gtag('event', 'click_whatsapp', {event_category: 'CTA'})">

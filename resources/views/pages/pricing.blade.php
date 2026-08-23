@@ -65,7 +65,7 @@ $breadcrumbs = [
         <h2 class="text-2xl font-bold mb-4">Preventivo Gratuito</h2>
         <p class="text-blue-100 mb-6">Non sei sicuro del prezzo? Contattaci per un preventivo gratuito e senza impegno.</p>
         <div class="flex gap-4 justify-center flex-wrap">
-            <a href="tel:+390110000000" class="bg-white text-blue-700 font-bold px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors">📞 011 000 0000</a>
+            <a href="tel:+393515022219" class="bg-white text-blue-700 font-bold px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors">📞 351 502 2219</a>
             <a href="{{ route('quote') }}" class="bg-amber-400 text-blue-900 font-bold px-6 py-3 rounded-lg hover:bg-amber-300 transition-colors">Richiedi Preventivo Online</a>
         </div>
     </div>

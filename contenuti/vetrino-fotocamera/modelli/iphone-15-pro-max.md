@@ -8,7 +8,7 @@ slug: "iphone-15-pro-max"
 
 > **Prezzo unico: 60€ tutto incluso** — vetrino di ricambio, manodopera, garanzia 12 mesi. Diagnosi gratuita prima dell'intervento.
 >
-> [Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Compila il modulo](#prenota)
+> [Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Compila il modulo](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 15 Pro Max
 
@@ -50,4 +50,4 @@ Non è obbligatorio, ma con la prenotazione WhatsApp trovi il ricambio pronto e 
 
 Il messaggio WhatsApp è già scritto — *"Vetrino fotocamera iPhone 15 Pro Max — 60€"* — invialo e ti confermiamo giorno e ora. Altrimenti chiama il laboratorio o compila il modulo.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Modulo di prenotazione](#prenota)

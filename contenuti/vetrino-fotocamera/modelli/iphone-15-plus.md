@@ -8,7 +8,7 @@ slug: "iphone-15-plus"
 
 > **Prezzo unico: 60€ tutto incluso** — ricambio, manodopera, garanzia 12 mesi. Diagnosi gratuita prima di intervenire.
 >
-> [Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Prenota dal modulo](#prenota)
+> [Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Prenota dal modulo](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 15 Plus
 
@@ -50,4 +50,4 @@ Sì: scrivici su WhatsApp indicando la fascia oraria, prepariamo il ricambio e i
 
 Messaggio WhatsApp già compilato — *"Vetrino fotocamera iPhone 15 Plus — 60€"* — con conferma rapida della prima fascia libera. In alternativa, telefono o modulo online.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20Plus%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)

@@ -11,7 +11,7 @@ Tre lenti disposte a triangolo in un modulo squadrato: la fotocamera di iPhone 1
 > ## Prezzo unico: 60€ — tutto incluso
 > Tre vetrini o uno solo, il prezzo non cambia: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2011%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+390110000000) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-11-pro)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2011%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+393515022219) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-11-pro)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 11 Pro
 
@@ -52,4 +52,4 @@ Ricambi di qualità premium con trattamento ottico anti-riflesso equivalente all
 
 ---
 
-**Vetrino di iPhone 11 Pro crepato?** [Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2011%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 11 Pro a 60€."* è già compilato. Oppure passa in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 11 Pro crepato?** [Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2011%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 11 Pro a 60€."* è già compilato. Oppure passa in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.

@@ -29,7 +29,7 @@
                 <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Telefono *</label>
                 <input type="tel" name="phone" id="phone" required
                        value="{{ old('phone') }}"
-                       placeholder="+39 333 000 0000"
+                       placeholder="+39 351 502 2219"
                        class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition @error('phone') border-red-400 @enderror">
                 @error('phone')<p class="text-red-500 text-xs mt-1">{{ $message }}</p>@enderror
             </div>

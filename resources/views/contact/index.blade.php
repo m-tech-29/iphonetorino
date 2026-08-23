@@ -16,19 +16,19 @@ $breadcrumbs = [
         </div>
 
         <div class="grid lg:grid-cols-3 gap-8 mb-12">
-            <a href="tel:+390110000000" class="bg-white rounded-xl shadow-md p-8 text-center border border-gray-100 hover:shadow-xl hover:border-blue-200 transition-all">
+            <a href="tel:+393515022219" class="bg-white rounded-xl shadow-md p-8 text-center border border-gray-100 hover:shadow-xl hover:border-blue-200 transition-all">
                 <div class="text-5xl mb-4">📞</div>
                 <h2 class="text-xl font-bold text-gray-900 mb-2">Chiamaci</h2>
                 <p class="text-gray-600 mb-4">Risposta immediata durante l'orario di lavoro</p>
-                <div class="text-blue-700 font-bold text-2xl">011 000 0000</div>
+                <div class="text-blue-700 font-bold text-2xl">351 502 2219</div>
                 <div class="text-gray-500 text-sm mt-2">Lun-Ven 9-19 | Sab 9-17</div>
             </a>
-            <a href="https://wa.me/393330000000?text=Ciao,%20ho%20bisogno%20di%20assistenza%20per%20il%20mio%20iPhone" target="_blank" rel="noopener"
+            <a href="https://wa.me/393515022219?text=Ciao,%20ho%20bisogno%20di%20assistenza%20per%20il%20mio%20iPhone" target="_blank" rel="noopener"
                class="bg-white rounded-xl shadow-md p-8 text-center border border-gray-100 hover:shadow-xl hover:border-green-200 transition-all">
                 <div class="text-5xl mb-4">💬</div>
                 <h2 class="text-xl font-bold text-gray-900 mb-2">WhatsApp</h2>
                 <p class="text-gray-600 mb-4">Scrivici un messaggio, rispondiamo subito</p>
-                <div class="text-green-600 font-bold text-2xl">333 000 0000</div>
+                <div class="text-green-600 font-bold text-2xl">351 502 2219</div>
                 <div class="text-gray-500 text-sm mt-2">Risposta in pochi minuti</div>
             </a>
             <div class="bg-white rounded-xl shadow-md p-8 text-center border border-gray-100">

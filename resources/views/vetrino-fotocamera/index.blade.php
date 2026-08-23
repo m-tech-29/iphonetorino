@@ -18,8 +18,8 @@ $breadcrumbs = [
                 garanzia 12 mesi, diagnosi gratuita. Laboratorio in Corso Allamano 17, Torino.
             </p>
             <div class="flex flex-wrap gap-3">
-                <a href="tel:+390110000000" class="btn-primary">📞 Chiama Ora</a>
-                <a href="https://wa.me/393330000000?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+                <a href="tel:+393515022219" class="btn-primary">📞 Chiama Ora</a>
+                <a href="https://wa.me/393515022219?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
                 <a href="{{ route('quote') }}" class="btn-primary bg-white/20 hover:bg-white/30">Prenota la Riparazione</a>
             </div>
         </div>
@@ -98,7 +98,7 @@ $breadcrumbs = [
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Lun - Ven</span><strong>9:00 - 19:00</strong></div>
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Sabato</span><strong>9:00 - 17:00</strong></div>
                     <div class="flex justify-between border-b border-gray-100 py-2"><span>Domenica</span><span class="text-gray-400">Chiuso</span></div>
-                    <div class="flex justify-between border-b border-gray-100 py-2"><span>Telefono</span><a href="tel:+390110000000" class="font-semibold text-blue-700">011 000 0000</a></div>
+                    <div class="flex justify-between border-b border-gray-100 py-2"><span>Telefono</span><a href="tel:+393515022219" class="font-semibold text-blue-700">351 502 2219</a></div>
                 </div>
             </div>
         </div>
@@ -109,10 +109,10 @@ $breadcrumbs = [
                 <h3 class="text-lg font-bold mb-4">Prenota la Riparazione</h3>
                 <p class="text-blue-100 text-sm mb-4">Vetrino fotocamera: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.</p>
                 <div class="space-y-3">
-                    <a href="tel:+390110000000" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
-                        📞 011 000 0000
+                    <a href="tel:+393515022219" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                        📞 351 502 2219
                     </a>
-                    <a href="https://wa.me/393330000000?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                    <a href="https://wa.me/393515022219?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
                         💬 WhatsApp
                     </a>
                     <a href="{{ route('quote') }}" class="flex items-center gap-2 bg-white/20 hover:bg-white/30 text-white font-semibold px-4 py-3 rounded-lg transition-colors w-full justify-center">
@@ -151,8 +151,8 @@ $breadcrumbs = [
         <h2 class="text-2xl font-bold mb-4">Vetrino rotto? Lo sostituiamo oggi stesso a 60€</h2>
         <p class="text-blue-100 mb-6">Diagnosi gratuita, 30 minuti in laboratorio, garanzia 12 mesi. Corso Allamano 17, Torino.</p>
         <div class="flex gap-4 justify-center flex-wrap">
-            <a href="tel:+390110000000" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
-            <a href="https://wa.me/393330000000?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
+            <a href="tel:+393515022219" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
+            <a href="https://wa.me/393515022219?text={{ rawurlencode('Vetrino fotocamera iPhone — 60€') }}" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
         </div>
     </div>
 </section>

@@ -11,7 +11,7 @@ iPhone 8 Plus ha la doppia fotocamera orizzontale che sporge dal retro in vetro:
 > ## Prezzo unico: 60€ — tutto incluso
 > Uno o due vetrini da cambiare, il prezzo non cambia: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%208%20Plus%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+390110000000) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-8-plus)
+> [📲 Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%208%20Plus%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+393515022219) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-8-plus)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 8 Plus
 
@@ -52,4 +52,4 @@ Certo: l'intervento dura circa 30 minuti e da noi si aspetta comodamente in labo
 
 ---
 
-**Vetrino di iPhone 8 Plus crepato?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%208%20Plus%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 8 Plus a 60€."* è già scritto per te. Oppure passa in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 8 Plus crepato?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%208%20Plus%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 8 Plus a 60€."* è già scritto per te. Oppure passa in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.

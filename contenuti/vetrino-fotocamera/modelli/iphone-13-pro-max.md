@@ -11,7 +11,7 @@ Il modulo fotocamera più grande mai montato su un iPhone fino al 2021, su un co
 > ## Prezzo unico: 60€ — tutto incluso
 > Il top di gamma paga come gli altri: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20Max%20a%2060%E2%82%AC.) · [📞 Chiama ora](tel:+390110000000) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-pro-max)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20Max%20a%2060%E2%82%AC.) · [📞 Chiama ora](tel:+393515022219) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13-pro-max)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 13 Pro Max
 
@@ -52,4 +52,4 @@ Sì, accettiamo carte, bancomat e contanti: il prezzo resta 60€ con qualsiasi 
 
 ---
 
-**Vetrino di iPhone 13 Pro Max rotto?** [Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20Max%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 Pro Max a 60€."* — oppure vieni in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 13 Pro Max rotto?** [Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20Pro%20Max%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 Pro Max a 60€."* — oppure vieni in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

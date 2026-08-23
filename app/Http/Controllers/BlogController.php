@@ -177,7 +177,7 @@ class BlogController extends Controller
 <h3>Cosa fate della vecchia batteria?</h3>
 <p>La consegniamo allo smaltimento RAEE autorizzato. Le batterie al litio sono rifiuti speciali: non vanno mai buttate nella spazzatura domestica. Con noi lo smaltimento corretto è incluso nel servizio, senza costi aggiuntivi.</p>
 <h2>Vieni a trovarci a Torino</h2>
-<p>Se il tuo iPhone 13 ha lo schermo sollevato, non aspettare: ogni giorno in più aumenta il rischio di danni al display. Passa direttamente nel nostro laboratorio in <strong>Via Roma 1, Torino</strong>: siamo aperti <strong>Lun-Ven 9:00-19:00 e Sabato 9:00-17:00</strong> (domenica chiuso) e non serve appuntamento. Se preferisci, chiamaci al <a href="tel:+390110000000">011 000 0000</a>, scrivici su <a href="https://wa.me/393330000000?text=Ciao,%20ho%20un%20iPhone%2013%20con%20la%20batteria%20gonfia" target="_blank" rel="noopener">WhatsApp</a> o richiedi prima un <a href="/preventivo">preventivo gratuito</a> online.</p>',
+<p>Se il tuo iPhone 13 ha lo schermo sollevato, non aspettare: ogni giorno in più aumenta il rischio di danni al display. Passa direttamente nel nostro laboratorio in <strong>Via Roma 1, Torino</strong>: siamo aperti <strong>Lun-Ven 9:00-19:00 e Sabato 9:00-17:00</strong> (domenica chiuso) e non serve appuntamento. Se preferisci, chiamaci al <a href="tel:+393515022219">351 502 2219</a>, scrivici su <a href="https://wa.me/393515022219?text=Ciao,%20ho%20un%20iPhone%2013%20con%20la%20batteria%20gonfia" target="_blank" rel="noopener">WhatsApp</a> o richiedi prima un <a href="/preventivo">preventivo gratuito</a> online.</p>',
             ],
             [
                 'slug' => 'come-capire-se-batteria-iphone-va-sostituita',

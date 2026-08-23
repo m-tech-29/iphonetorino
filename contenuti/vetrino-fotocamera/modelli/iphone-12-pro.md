@@ -11,7 +11,7 @@ Tre lenti più lo scanner LiDAR: il modulo di iPhone 12 Pro è il più ricco del
 > ## Prezzo unico: 60€ — tutto incluso
 > Triplo modulo o lente singola, il prezzo è identico: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+390110000000) · [📝 Prenota dal sito](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12-pro)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20Pro%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+393515022219) · [📝 Prenota dal sito](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12-pro)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 12 Pro
 
@@ -52,4 +52,4 @@ Ricambi premium con trattamento ottico equivalente all'originale: stessa traspar
 
 ---
 
-**Vetrino di iPhone 12 Pro crepato?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 Pro a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 12 Pro crepato?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20Pro%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 Pro a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

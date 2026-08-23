@@ -11,7 +11,7 @@ Il modulo fotocamera verticale di iPhone X — quello "a semaforo" nell'angolo d
 > ## Prezzo unico: 60€ — tutto incluso
 > Ricambio, manodopera e garanzia 12 mesi. Il preventivo lo conosci già prima di entrare.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20X%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+390110000000) · [📝 Modulo di prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-x)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20X%20a%2060%E2%82%AC.) · [📞 Chiamaci](tel:+393515022219) · [📝 Modulo di prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-x)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone X
 
@@ -52,4 +52,4 @@ Te lo diciamo subito con la diagnosi gratuita e ti prepariamo un preventivo sepa
 
 ---
 
-**Vetrino di iPhone X rotto?** [Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20X%20a%2060%E2%82%AC.) — trovi già pronto il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone X a 60€."* Oppure vieni in Corso Allamano 17, Torino: diagnosi gratuita, 60€, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone X rotto?** [Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20X%20a%2060%E2%82%AC.) — trovi già pronto il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone X a 60€."* Oppure vieni in Corso Allamano 17, Torino: diagnosi gratuita, 60€, 30 minuti, garanzia 12 mesi.

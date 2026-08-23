@@ -22,7 +22,7 @@ $breadcrumbs = [
                 </svg>
                 <div>
                     <div class="font-semibold">{{ session('success') }}</div>
-                    <div class="text-sm text-green-700 mt-1">Puoi anche chiamarci direttamente al <a href="tel:+390110000000" class="font-bold underline">011 000 0000</a></div>
+                    <div class="text-sm text-green-700 mt-1">Puoi anche chiamarci direttamente al <a href="tel:+393515022219" class="font-bold underline">351 502 2219</a></div>
                 </div>
             </div>
         @endif
@@ -41,7 +41,7 @@ $breadcrumbs = [
                     <div>
                         <label class="block text-sm font-medium text-gray-700 mb-1">Telefono *</label>
                         <input type="tel" name="phone" required value="{{ old('phone') }}"
-                               placeholder="+39 333 000 0000"
+                               placeholder="+39 333 123 4567"
                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent @error('phone') border-red-400 @enderror">
                         @error('phone')<p class="text-red-500 text-xs mt-1">{{ $message }}</p>@enderror
                     </div>
@@ -92,12 +92,12 @@ $breadcrumbs = [
         </div>
 
         <div class="mt-8 grid sm:grid-cols-2 gap-4 text-center">
-            <a href="tel:+390110000000" class="bg-blue-700 text-white rounded-xl p-5 hover:bg-blue-800 transition-colors">
+            <a href="tel:+393515022219" class="bg-blue-700 text-white rounded-xl p-5 hover:bg-blue-800 transition-colors">
                 <div class="text-2xl mb-2">📞</div>
                 <div class="font-bold">Chiama Subito</div>
-                <div class="text-blue-200 text-sm">011 000 0000</div>
+                <div class="text-blue-200 text-sm">351 502 2219</div>
             </a>
-            <a href="https://wa.me/393330000000?text=Ciao,%20vorrei%20un%20preventivo%20gratuito" target="_blank"
+            <a href="https://wa.me/393515022219?text=Ciao,%20vorrei%20un%20preventivo%20gratuito" target="_blank"
                class="bg-green-500 text-white rounded-xl p-5 hover:bg-green-600 transition-colors">
                 <div class="text-2xl mb-2">💬</div>
                 <div class="font-bold">WhatsApp</div>

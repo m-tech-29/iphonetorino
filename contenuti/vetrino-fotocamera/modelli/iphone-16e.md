@@ -8,7 +8,7 @@ slug: "iphone-16e"
 
 > **60€ — prezzo unico, tutto incluso**: ricambio, manodopera, garanzia 12 mesi. Diagnosi gratuita.
 >
-> [Scrivici su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2016e%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Prenota online](#prenota)
+> [Scrivici su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2016e%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Prenota online](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 16e
 
@@ -50,4 +50,4 @@ Certo: l'intervento dura circa 30 minuti e puoi attendere in laboratorio. Prenot
 
 Il messaggio WhatsApp è già pronto — *"Vetrino fotocamera iPhone 16e — 60€"* — invialo e ti confermiamo subito la disponibilità. Oppure chiama o compila il modulo: diagnosi gratuita, riparazione in 30 minuti, garanzia 12 mesi.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2016e%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2016e%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)

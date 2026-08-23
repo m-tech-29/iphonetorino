@@ -25,8 +25,8 @@ $breadcrumbs = [
             <h3 class="font-bold text-gray-900 mb-2">Hai bisogno di aiuto con il tuo iPhone?</h3>
             <p class="text-gray-600 mb-4">Il nostro centro a Torino è pronto ad aiutarti. Diagnosi gratuita.</p>
             <div class="flex gap-3 justify-center flex-wrap">
-                <a href="tel:+390110000000" class="btn-primary"><span aria-hidden="true">📞</span> Chiama Ora</a>
-                <a href="https://wa.me/393330000000?text=Ciao,%20ho%20letto%20l'articolo%20{{ urlencode($post['title']) }}%20e%20avrei%20bisogno%20di%20assistenza%20per%20il%20mio%20iPhone" target="_blank" rel="noopener" class="btn-whatsapp"><span aria-hidden="true">💬</span> WhatsApp</a>
+                <a href="tel:+393515022219" class="btn-primary"><span aria-hidden="true">📞</span> Chiama Ora</a>
+                <a href="https://wa.me/393515022219?text=Ciao,%20ho%20letto%20l'articolo%20{{ urlencode($post['title']) }}%20e%20avrei%20bisogno%20di%20assistenza%20per%20il%20mio%20iPhone" target="_blank" rel="noopener" class="btn-whatsapp"><span aria-hidden="true">💬</span> WhatsApp</a>
                 <a href="{{ route('quote') }}" class="btn-outline">Preventivo Gratuito</a>
             </div>
         </div>

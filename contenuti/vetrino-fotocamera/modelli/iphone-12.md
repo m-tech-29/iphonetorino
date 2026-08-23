@@ -11,7 +11,7 @@ iPhone 12 ha il Ceramic Shield davanti, ma dietro il vetro è quello tradizional
 > ## Prezzo unico: 60€ — tutto incluso
 > Vetrini, manodopera e garanzia 12 mesi: tutto compreso, sempre 60€.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+390110000000) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+393515022219) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 12
 
@@ -52,4 +52,4 @@ No, accettiamo anche ingressi diretti in Corso Allamano 17. La prenotazione (Wha
 
 ---
 
-**Vetrino di iPhone 12 rotto?** [Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 a 60€."* — oppure vieni in Corso Allamano 17, Torino: diagnosi gratuita, 60€, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 12 rotto?** [Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 a 60€."* — oppure vieni in Corso Allamano 17, Torino: diagnosi gratuita, 60€, 30 minuti, garanzia 12 mesi.

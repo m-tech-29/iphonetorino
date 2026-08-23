@@ -8,7 +8,7 @@ slug: "iphone-15"
 
 > **60€, prezzo unico tutto incluso**: vetrino di ricambio, manodopera, garanzia 12 mesi. La diagnosi è sempre gratuita.
 >
-> [WhatsApp con messaggio pronto](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20%E2%80%94%2060%E2%82%AC) · [Telefona](tel:+390110000000) · [Modulo online](#prenota)
+> [WhatsApp con messaggio pronto](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20%E2%80%94%2060%E2%82%AC) · [Telefona](tel:+393515022219) · [Modulo online](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 15
 
@@ -50,4 +50,4 @@ Circa 30 minuti in negozio. Con la prenotazione WhatsApp l'attesa si riduce ai s
 
 Il messaggio WhatsApp è già pronto — *"Vetrino fotocamera iPhone 15 — 60€"* — invialo e ti confermiamo la fascia oraria. Altrimenti chiama il laboratorio o compila il modulo: diagnosi gratuita, 30 minuti, garanzia 12 mesi.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2015%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2015%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Modulo di prenotazione](#prenota)

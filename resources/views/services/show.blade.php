@@ -18,8 +18,8 @@ $breadcrumbs = [
                 <h1 class="text-3xl md:text-4xl font-extrabold mb-4">{{ $service['h1'] }}</h1>
                 <p class="text-xl text-blue-100 mb-6">{{ $service['meta_description'] }}</p>
                 <div class="flex flex-wrap gap-3">
-                    <a href="tel:+390110000000" class="btn-primary">📞 Chiama Ora</a>
-                    <a href="https://wa.me/393330000000?text=Ciao,%20ho%20bisogno%20di%20{{ urlencode($service['title']) }}" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+                    <a href="tel:+393515022219" class="btn-primary">📞 Chiama Ora</a>
+                    <a href="https://wa.me/393515022219?text=Ciao,%20ho%20bisogno%20di%20{{ urlencode($service['title']) }}" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
                     <a href="{{ route('quote') }}" class="bg-white/20 hover:bg-white/30 text-white font-semibold px-6 py-3 rounded-lg transition-colors">Preventivo Gratuito</a>
                 </div>
             </div>
@@ -120,10 +120,10 @@ $breadcrumbs = [
                     <h3 class="text-lg font-bold mb-4">Prenota la Riparazione</h3>
                     <p class="text-blue-100 text-sm mb-4">Diagnosi gratuita. Preventivo trasparente. Intervento in giornata.</p>
                     <div class="space-y-3">
-                        <a href="tel:+390110000000" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
-                            📞 011 000 0000
+                        <a href="tel:+393515022219" class="flex items-center gap-2 bg-white text-blue-700 hover:bg-blue-50 font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                            📞 351 502 2219
                         </a>
-                        <a href="https://wa.me/393330000000?text=Ciao,%20vorrei%20informazioni%20su%20{{ urlencode($service['title']) }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
+                        <a href="https://wa.me/393515022219?text=Ciao,%20vorrei%20informazioni%20su%20{{ urlencode($service['title']) }}" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-3 rounded-lg transition-colors w-full justify-center">
                             💬 WhatsApp
                         </a>
                     </div>

@@ -11,7 +11,7 @@ iPhone 13 è uno dei modelli più diffusi a Torino, e non a caso è anche quello
 > ## Prezzo unico: 60€ — tutto incluso
 > Ricambio, manodopera e garanzia 12 mesi. Niente preventivi a sorpresa: 60€ e basta.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+390110000000) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20a%2060%E2%82%AC.) · [📞 Chiama il laboratorio](tel:+393515022219) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-13)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 13
 
@@ -52,4 +52,4 @@ Dipende dal componente: te lo dice la diagnosi gratuita con un preventivo chiaro
 
 ---
 
-**Vetrino di iPhone 13 rotto?** [Scrivici su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 a 60€."* — oppure vieni in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 13 rotto?** [Scrivici su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2013%20a%2060%E2%82%AC.) con il messaggio già pronto *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 13 a 60€."* — oppure vieni in Corso Allamano 17, Torino: 60€, 30 minuti, garanzia 12 mesi.

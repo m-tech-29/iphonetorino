@@ -22,13 +22,13 @@
                     Assistenza rapida e professionale per tutti i modelli iPhone. Schermo, batteria, fotocamera e molto altro. <strong class="text-white">Intervento in 30 minuti.</strong> Garanzia 12 mesi su ogni riparazione.
                 </p>
                 <div class="flex flex-wrap gap-4 mb-8">
-                    <a href="tel:+390110000000" class="btn-primary text-lg px-8 py-4">
+                    <a href="tel:+393515022219" class="btn-primary text-lg px-8 py-4">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
                         </svg>
                         Chiama Ora
                     </a>
-                    <a href="https://wa.me/393330000000?text=Ciao,%20ho%20bisogno%20di%20riparare%20il%20mio%20iPhone" target="_blank" class="btn-whatsapp text-lg px-8 py-4">
+                    <a href="https://wa.me/393515022219?text=Ciao,%20ho%20bisogno%20di%20riparare%20il%20mio%20iPhone" target="_blank" class="btn-whatsapp text-lg px-8 py-4">
                         💬 WhatsApp
                     </a>
                     <a href="{{ route('quote') }}" class="btn-outline text-lg px-8 py-4 border-white text-white hover:bg-white hover:text-blue-800">
@@ -212,10 +212,10 @@
         <h2 class="text-3xl md:text-4xl font-bold mb-4">Hai il tuo iPhone rotto?</h2>
         <p class="text-xl text-blue-100 mb-8">Siamo a Torino e siamo pronti ad aiutarti. Contattaci ora per un preventivo gratuito.</p>
         <div class="flex flex-wrap gap-4 justify-center">
-            <a href="tel:+390110000000" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-8 py-4 rounded-lg transition-colors inline-flex items-center gap-2 text-lg">
-                📞 011 000 0000
+            <a href="tel:+393515022219" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-8 py-4 rounded-lg transition-colors inline-flex items-center gap-2 text-lg">
+                📞 351 502 2219
             </a>
-            <a href="https://wa.me/393330000000?text=Ciao,%20ho%20bisogno%20di%20un%20preventivo" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-8 py-4 rounded-lg transition-colors inline-flex items-center gap-2 text-lg">
+            <a href="https://wa.me/393515022219?text=Ciao,%20ho%20bisogno%20di%20un%20preventivo" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-8 py-4 rounded-lg transition-colors inline-flex items-center gap-2 text-lg">
                 💬 WhatsApp
             </a>
         </div>
@@ -279,11 +279,11 @@
                     </div>
                     <div class="flex items-center gap-3">
                         <span class="text-blue-700 text-xl">📞</span>
-                        <a href="tel:+390110000000" class="hover:text-blue-700"><strong>011 000 0000</strong></a>
+                        <a href="tel:+393515022219" class="hover:text-blue-700"><strong>351 502 2219</strong></a>
                     </div>
                     <div class="flex items-center gap-3">
                         <span class="text-green-500 text-xl">💬</span>
-                        <a href="https://wa.me/393330000000" target="_blank" class="hover:text-green-600"><strong>333 000 0000</strong> (WhatsApp)</a>
+                        <a href="https://wa.me/393515022219" target="_blank" class="hover:text-green-600"><strong>351 502 2219</strong> (WhatsApp)</a>
                     </div>
                     <div class="flex items-start gap-3">
                         <span class="text-blue-700 text-xl">🕐</span>

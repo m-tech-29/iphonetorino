@@ -35,8 +35,8 @@ $breadcrumbs = [
         <h2 class="text-3xl font-bold mb-4">Non trovi il tuo problema?</h2>
         <p class="text-blue-100 mb-6 text-lg">Contattaci per una diagnosi gratuita. Risolviamo quasi tutti i problemi iPhone.</p>
         <div class="flex gap-4 justify-center flex-wrap">
-            <a href="tel:+390110000000" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
-            <a href="https://wa.me/393330000000" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
+            <a href="tel:+393515022219" class="bg-white text-blue-700 hover:bg-blue-50 font-bold px-6 py-3 rounded-lg transition-colors">📞 Chiama Ora</a>
+            <a href="https://wa.me/393515022219" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">💬 WhatsApp</a>
         </div>
     </div>
 </section>

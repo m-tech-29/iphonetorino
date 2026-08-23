@@ -8,7 +8,7 @@ slug: "iphone-14-pro-max"
 
 > **Prezzo unico: 60€**, tutto incluso — ricambio, manodopera, garanzia 12 mesi. Diagnosi gratuita in laboratorio.
 >
-> [Prenota via WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2014%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+390110000000) · [Compila il modulo](#prenota)
+> [Prenota via WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2014%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama ora](tel:+393515022219) · [Compila il modulo](#prenota)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 14 Pro Max
 
@@ -50,4 +50,4 @@ Sì, accettiamo ingressi liberi. Prenotando su WhatsApp però riduci l'attesa e 
 
 Messaggio WhatsApp già compilato — *"Vetrino fotocamera iPhone 14 Pro Max — 60€"* — risposta in pochi minuti con la prima disponibilità. Oppure telefona o usa il modulo online.
 
-[Prenota su WhatsApp](https://wa.me/393330000000?text=Vetrino%20fotocamera%20iPhone%2014%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+390110000000) · [Modulo di prenotazione](#prenota)
+[Prenota su WhatsApp](https://wa.me/393515022219?text=Vetrino%20fotocamera%20iPhone%2014%20Pro%20Max%20%E2%80%94%2060%E2%82%AC) · [Chiama il laboratorio](tel:+393515022219) · [Modulo di prenotazione](#prenota)

@@ -11,7 +11,7 @@ Piccolo fuori, grande dentro: su iPhone 12 mini il modulo fotocamera occupa una 
 > ## Prezzo unico: 60€ — tutto incluso
 > Ricambio, manodopera e garanzia 12 mesi compresi. Il prezzo non dipende dal modello: è sempre 60€.
 >
-> [📲 WhatsApp con messaggio pronto](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20mini%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+390110000000) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12-mini)
+> [📲 WhatsApp con messaggio pronto](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20mini%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+393515022219) · [📝 Prenota online](/prenota/?servizio=vetrino-fotocamera&modello=iphone-12-mini)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone 12 mini
 
@@ -52,4 +52,4 @@ Certo: accettiamo carte, bancomat e contanti. Il prezzo resta 60€ con qualsias
 
 ---
 
-**Vetrino di iPhone 12 mini crepato?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20mini%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 mini a 60€."* è già scritto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone 12 mini crepato?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%2012%20mini%20a%2060%E2%82%AC.) — il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone 12 mini a 60€."* è già scritto. Oppure passa in Corso Allamano 17, Torino: 60€ tutto incluso, 30 minuti, garanzia 12 mesi.

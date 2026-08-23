@@ -11,7 +11,7 @@ iPhone XS Max è grande e pesante: quando scivola di mano, la capsula fotocamera
 > ## Prezzo unico: 60€ — tutto incluso
 > Il prezzo lo leggi qui, non al banco: 60€ con ricambio, manodopera e garanzia 12 mesi.
 >
-> [📲 Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XS%20Max%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+390110000000) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-xs-max)
+> [📲 Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XS%20Max%20a%2060%E2%82%AC.) · [📞 Telefonaci](tel:+393515022219) · [📝 Modulo prenotazione](/prenota/?servizio=vetrino-fotocamera&modello=iphone-xs-max)
 
 ## Quanto costa cambiare il vetrino della fotocamera di iPhone XS Max
 
@@ -52,4 +52,4 @@ Sì, da noi l'attesa si fa in laboratorio: in circa mezz'ora il tuo XS Max torna
 
 ---
 
-**Vetrino di iPhone XS Max rotto?** [Prenota su WhatsApp](https://wa.me/393330000000?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XS%20Max%20a%2060%E2%82%AC.): il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone XS Max a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino — 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
+**Vetrino di iPhone XS Max rotto?** [Prenota su WhatsApp](https://wa.me/393515022219?text=Ciao!%20Vorrei%20prenotare%20la%20sostituzione%20del%20vetrino%20fotocamera%20del%20mio%20iPhone%20XS%20Max%20a%2060%E2%82%AC.): il messaggio *"Ciao! Vorrei prenotare la sostituzione del vetrino fotocamera del mio iPhone XS Max a 60€."* è già pronto. Oppure passa in Corso Allamano 17, Torino — 60€ tutto incluso, 30 minuti, garanzia 12 mesi.
