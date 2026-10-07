@@ -21,6 +21,10 @@ use App\Http\Controllers\Admin\AdminPricingController;
 // Homepage
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
+// Legacy URL redirects (vecchi URL pre-Laravel ora in 404 — conserva link equity)
+Route::redirect('/licenza-immagini', '/', 301);
+Route::redirect('/10', '/', 301);
+
 // Service pages
 Route::get('/servizi', [ServiceController::class, 'index'])->name('services.index');
 Route::get('/servizi/{slug}', [ServiceController::class, 'show'])->name('services.show');
