@@ -16,7 +16,7 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 16 a Torino',
                 'intro' => 'Il nostro centro di assistenza iPhone a Torino è specializzato nella riparazione di tutti i modelli iPhone 16. Offriamo un servizio professionale con garanzia 12 mesi su tutti gli interventi.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display OLED', 'price' => 149, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Display OLED', 'price' => 180, 'time' => '45 min'],
                     ['name' => 'Sostituzione Batteria', 'price' => 79, 'time' => '30 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 139, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore USB-C', 'price' => 89, 'time' => '1 ora'],
@@ -34,7 +34,7 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 15 a Torino',
                 'intro' => 'Offriamo assistenza completa per iPhone 15 a Torino. Il primo iPhone con connettore USB-C, ripariamo tutti i componenti con pezzi di alta qualità.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display OLED', 'price' => 139, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Display OLED', 'price' => 168, 'time' => '45 min'],
                     ['name' => 'Sostituzione Batteria', 'price' => 69, 'time' => '30 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 129, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore USB-C', 'price' => 85, 'time' => '1 ora'],
@@ -52,7 +52,7 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 14 a Torino',
                 'intro' => 'Centro di riparazione specializzato iPhone 14 a Torino. Ripariamo tutti i guasti con componenti di qualità e garanzia inclusa.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display OLED', 'price' => 129, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Display OLED', 'price' => 156, 'time' => '45 min'],
                     ['name' => 'Sostituzione Batteria', 'price' => 59, 'time' => '30 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 119, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore Lightning', 'price' => 79, 'time' => '1 ora'],
@@ -70,8 +70,8 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 13 a Torino',
                 'intro' => 'Il tuo iPhone 13 ha bisogno di assistenza? Il nostro centro a Torino offre riparazioni rapide con pezzi di ricambio certificati e garanzia.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display OLED', 'price' => 119, 'time' => '45 min'],
-                    ['name' => 'Sostituzione Batteria', 'price' => 65, 'time' => '30 min'],
+                    ['name' => 'Sostituzione Display OLED', 'price' => 144, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Batteria', 'price' => 62, 'time' => '30 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 109, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore Lightning', 'price' => 72, 'time' => '1 ora'],
                     ['name' => 'Sostituzione Vetro Posteriore', 'price' => 79, 'time' => '1-2 ore'],
@@ -88,7 +88,7 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 12 a Torino',
                 'intro' => 'Il tuo iPhone 12 necessita di riparazione? Siamo il centro di fiducia a Torino per l\'assistenza iPhone 12 con prezzi competitivi.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display OLED', 'price' => 109, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Display OLED', 'price' => 132, 'time' => '45 min'],
                     ['name' => 'Sostituzione Batteria', 'price' => 55, 'time' => '20 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 99, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore Lightning', 'price' => 69, 'time' => '1 ora'],
@@ -106,7 +106,7 @@ class ModelsData
                 'h1' => 'Riparazione iPhone 11 a Torino',
                 'intro' => 'L\'iPhone 11 è ancora uno dei dispositivi più diffusi a Torino. Il nostro centro offre riparazioni di alta qualità a prezzi accessibili.',
                 'repairs' => [
-                    ['name' => 'Sostituzione Display LCD Liquid Retina', 'price' => 99, 'time' => '45 min'],
+                    ['name' => 'Sostituzione Display LCD Liquid Retina', 'price' => 120, 'time' => '45 min'],
                     ['name' => 'Sostituzione Batteria', 'price' => 55, 'time' => '20 min'],
                     ['name' => 'Riparazione Fotocamera', 'price' => 89, 'time' => '1-2 ore'],
                     ['name' => 'Riparazione Connettore Lightning', 'price' => 65, 'time' => '1 ora'],
